@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const URL_PERRITOS = "https://dog.ceo/api/breeds/image/random/3";
+const URL_PERRITOS = "https://dog.ceo/api/breeds/image/random/6";
 const URL_RAZAS = "https://dog.ceo/api/breeds/list/all";
 
 const getPerritos = async()=>{
